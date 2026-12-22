@@ -1,0 +1,15 @@
+# Build outputs
+*.jar
+*.class
+build/
+out/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
